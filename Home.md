@@ -14,3 +14,5 @@ The confirmation for delete mails with Shift+Delete is bound to native TB functi
 Localized in english, italian, french, and (thanks to Mark Gerber) german.
 
 version 1.0 is available for Thunderbird 68.0 on [addons.thunderbird.net](https://addons.thunderbird.net/fr/thunderbird/addon/confirmbeforedelete/)
+
+if you find a bug you can open an issue: [issues](https://github.com/caligraf/ConfirmBeforeDelete/issues)
