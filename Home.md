@@ -14,7 +14,8 @@ All the confirms are active for default, but can be disabled from Add-on Options
 The confirmation for delete mails with Shift+Delete is bound to native TB function, when the option "Enable the confirm to delete the messages with shift+del" is checked it re-enable the TB default confirmation prompt on Shift+Delete.
 Localized in english, italian, french, and (thanks to Mark Gerber) german.
 
-version 1.1 is available for Thunderbird 68 on [addons.thunderbird.net](https://addons.thunderbird.net/fr/thunderbird/addon/confirmbeforedelete/)
-version 0.3.7 is available for Thunderbird 60 on [addons.thunderbird.net](https://addons.thunderbird.net/fr/thunderbird/addon/confirmbeforedelete/)
+For Thunderbird 68 version 1.1 is available on [addons.thunderbird.net](https://addons.thunderbird.net/fr/thunderbird/addon/confirmbeforedelete/)
+
+For Thunderbird 60 version 0.3.7 is available on [addons.thunderbird.net](https://addons.thunderbird.net/fr/thunderbird/addon/confirmbeforedelete/)
 
 if you find a bug you can open an issue: [issues](https://github.com/caligraf/ConfirmBeforeDelete/issues)
