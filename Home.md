@@ -6,7 +6,7 @@ Use cases covered are :
 - delete the contacts in the addressbook and in the contacts panel
 - delete mails and folders from the trash
 - delete calendar items (if you've Lightning installed)
-- empty the trash (this function is native on TB3)
+- empty the trash
 - move messages in the trash
 - delete messages from search window
 Moreover it can block deletion of messages and folder.
@@ -19,3 +19,11 @@ For Thunderbird 68 version 1.1 is available on [addons.thunderbird.net](https://
 For Thunderbird 60 version 0.3.7 is available on [addons.thunderbird.net](https://addons.thunderbird.net/fr/thunderbird/addon/confirmbeforedelete/)
 
 if you find a bug you can open an issue: [issues](https://github.com/caligraf/ConfirmBeforeDelete/issues)
+
+Version 1.2 is in development, it will contain:
+Fix of below bugs : 
+- open a message in a new window and click on delete button or press del does not show confirmation window
+- delete a message in search window does not show a confirmation window
+
+New Feature : 
+- possibility to protect message with a particular tag
