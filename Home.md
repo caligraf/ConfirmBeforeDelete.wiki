@@ -27,3 +27,5 @@ Fix of below bugs :
 
 New Feature : 
 - possibility to protect message with a particular tag
+
+you can install the version 1.2 if you want to test it [https://github.com/caligraf/ConfirmBeforeDelete/releases/download/1.2/ConfirmBeforeDelete.xpi](https://github.com/caligraf/ConfirmBeforeDelete/releases/download/1.2/ConfirmBeforeDelete.xpi)
