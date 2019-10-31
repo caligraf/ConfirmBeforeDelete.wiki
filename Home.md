@@ -9,18 +9,21 @@ Use cases covered are :
 - empty the trash
 - move messages in the trash
 - delete messages from search window
+- delete message with a choosen tag
 Moreover it can block deletion of messages and folder.
 All the confirms are active for default, but can be disabled from Add-on Options in Tools menu.
 The confirmation for delete mails with Shift+Delete is bound to native TB function, when the option "Enable the confirm to delete the messages with shift+del" is checked it re-enable the TB default confirmation prompt on Shift+Delete.
 Localized in english, italian, french, and (thanks to Mark Gerber) german.
 
-For Thunderbird 68 version 1.1 is available on [addons.thunderbird.net](https://addons.thunderbird.net/fr/thunderbird/addon/confirmbeforedelete/)
+For Thunderbird 68 version 1.3 is available on [addons.thunderbird.net](https://addons.thunderbird.net/fr/thunderbird/addon/confirmbeforedelete/)
 
-For Thunderbird 60 version 0.3.7 is available on [addons.thunderbird.net](https://addons.thunderbird.net/fr/thunderbird/addon/confirmbeforedelete/)
+For Thunderbird 60 version 0.3.8 is available on [addons.thunderbird.net](https://addons.thunderbird.net/fr/thunderbird/addon/confirmbeforedelete/)
 
 if you find a bug you can open an issue: [issues](https://github.com/caligraf/ConfirmBeforeDelete/issues)
 
-Version 1.2 is in development, it will contain:
+
+
+Version 1.3 contains:
 Fix of below bugs : 
 - open a message in a new window and click on delete button or press del does not show confirmation window
 - delete a message in search window does not show a confirmation window
@@ -28,4 +31,4 @@ Fix of below bugs :
 New Feature : 
 - possibility to protect message with a particular tag
 
-you can install the version 1.2 if you want to test it [https://github.com/caligraf/ConfirmBeforeDelete/releases/download/1.2/ConfirmBeforeDelete.xpi](https://github.com/caligraf/ConfirmBeforeDelete/releases/download/1.2/ConfirmBeforeDelete.xpi)
+you can install the version 1.3 if you want to test it [https://github.com/caligraf/ConfirmBeforeDelete/releases/download/1.3/ConfirmBeforeDelete.xpi](https://github.com/caligraf/ConfirmBeforeDelete/releases/download/1.3/ConfirmBeforeDelete.xpi)
