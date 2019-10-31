@@ -10,6 +10,7 @@ Use cases covered are :
 - move messages in the trash
 - delete messages from search window
 - delete message with a choosen tag
+
 Moreover it can block deletion of messages and folder.
 All the confirms are active for default, but can be disabled from Add-on Options in Tools menu.
 The confirmation for delete mails with Shift+Delete is bound to native TB function, when the option "Enable the confirm to delete the messages with shift+del" is checked it re-enable the TB default confirmation prompt on Shift+Delete.
