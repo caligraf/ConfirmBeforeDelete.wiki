@@ -33,3 +33,9 @@ New Feature :
 - possibility to protect message with a particular tag
 
 you can install the version 1.3 if you want to test it [https://github.com/caligraf/ConfirmBeforeDelete/releases/download/1.3/ConfirmBeforeDelete.xpi](https://github.com/caligraf/ConfirmBeforeDelete/releases/download/1.3/ConfirmBeforeDelete.xpi)
+
+Version 1.4
+First version compatible with TB 78
+
+Version 1.5.1
+Fix bugs related to Address book confirmation deletion
