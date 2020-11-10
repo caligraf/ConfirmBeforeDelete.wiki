@@ -40,8 +40,8 @@ Version 1.5.1
 Fix bugs related to Address book confirmation deletion
 
 Version 1.5.2
-add option "confirm move folder to trash"
-fix bug when popup was missing when drag and drop folder or message in trash
-for folders always keep TB popup that shows a message when delete a folder in trash
+* add option "confirm move folder to trash"
+* fix bug when popup was missing when drag and drop folder or message in trash
+* for folders always keep TB popup that shows a message when delete a folder in trash
 
 if you find a bug you can open an issue: [issues](https://github.com/caligraf/ConfirmBeforeDelete/issues)
