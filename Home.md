@@ -12,7 +12,7 @@ Use cases covered are :
 - delete message with a choosen tag
 
 Moreover it can block deletion of messages and folder.
-All the confirms are active for default, but can be disabled from Add-on Options in Tools menu.
+All the confirms are active by default, but can be disabled from Add-on Options in Tools menu.
 The confirmation for delete mails with Shift+Delete is bound to native TB function, when the option "Enable the confirm to delete the messages with shift+del" is checked it re-enable the TB default confirmation prompt on Shift+Delete.
 Localized in english, italian, french, and (thanks to Mark Gerber) german.
 
@@ -44,4 +44,6 @@ Version 1.5.2
 * fix bug when popup was missing when drag and drop folder or message in trash
 * for folders always keep TB popup that shows a message when delete a folder in trash
 
+Version 1.5.3
+* fix bug when delete a folder from trash
 if you find a bug you can open an issue: [issues](https://github.com/caligraf/ConfirmBeforeDelete/issues)
